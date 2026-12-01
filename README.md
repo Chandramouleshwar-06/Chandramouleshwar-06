@@ -9,10 +9,10 @@ Currently building Gain+, an offline-first fitness app in Flutter.
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4>Gain+</h4>
-      <p>Offline-first Android app for workouts, nutrition and recovery. Local SQLite with optional Firestore sync, Health Connect, a home-screen widget, programs, progressive-overload suggestions and progress charts.</p>
-      <p><sub>Flutter · Dart · SQLite · Firebase · Kotlin</sub></p>
-      <p><sub>Coming soon to Google Play</sub></p>
+      <h4><a href="https://github.com/Chandramouleshwar-06/tower-dash">Tower Dash</a></h4>
+      <p>Steampunk vertical platformer. Climb three themed towers past crushers, steam vents and electric fences, beat a boss at the top of each, and chase gold medal times. Dash, wall-jump, ladders, keycards and checkpoints.</p>
+      <p><sub>C++17 · SFML 3 · Emscripten · WebAssembly</sub></p>
+      <p><sub><a href="https://chandramouleshwar-06.github.io/tower-dash/">Play in the browser</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <h4><a href="https://github.com/Chandramouleshwar-06/realm-of-legends">Realm of Legends</a></h4>
@@ -28,6 +28,7 @@ Currently building Gain+, an offline-first fitness app in Flutter.
 ### Languages and tools
 
 <p>
+  <img src="https://img.shields.io/badge/C++-0B0D0E?style=flat-square&logo=cplusplus&logoColor=white" alt="C++">
   <img src="https://img.shields.io/badge/Dart-0B0D0E?style=flat-square&logo=dart&logoColor=white" alt="Dart">
   <img src="https://img.shields.io/badge/JavaScript-0B0D0E?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
   <img src="https://img.shields.io/badge/Kotlin-0B0D0E?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin">
